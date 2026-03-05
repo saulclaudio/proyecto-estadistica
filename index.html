@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto Final - Probabilidad y Estadística</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+<h1>📊 Probabilidad y Estadística</h1>
+<p>Proyecto Final Web App</p>
+</header>
+
+<main>
+
+<section class="card">
+<h2>Ingreso de Datos</h2>
+<textarea id="dataInput" placeholder="Ingresa mínimo 20 números separados por coma"></textarea>
+<div id="warning"></div>
+
+<div class="btn-group">
+<button onclick="calcularTodo()">Calcular</button>
+<button onclick="datosRandom()">Datos Aleatorios</button>
+<button onclick="limpiar()">Limpiar</button>
+<button onclick="window.print()">Exportar PDF</button>
+</div>
+</section>
+
+<section class="grid kpis">
+<div class="card"><h3>Media</h3><p id="media">—</p></div>
+<div class="card"><h3>Mediana</h3><p id="mediana">—</p></div>
+<div class="card"><h3>Moda</h3><p id="moda">—</p></div>
+<div class="card"><h3>Mínimo</h3><p id="min">—</p></div>
+<div class="card"><h3>Máximo</h3><p id="max">—</p></div>
+<div class="card"><h3>Rango</h3><p id="rango">—</p></div>
+</section>
+
+<section class="card">
+<h2>Tabla de Frecuencias</h2>
+<div id="tablaFrecuencia"></div>
+</section>
+
+<section class="card">
+<h2>Gráficas</h2>
+<canvas id="histograma"></canvas>
+<canvas id="poligono"></canvas>
+<canvas id="ojiva"></canvas>
+<canvas id="pareto"></canvas>
+</section>
+
+<section class="card">
+<h2>Permutaciones y Combinaciones</h2>
+<input type="number" id="nVal" placeholder="n">
+<input type="number" id="rVal" placeholder="r">
+<button onclick="calcularCombinatoria()">Calcular</button>
+<pre id="combOut"></pre>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>g
